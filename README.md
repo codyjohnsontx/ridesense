@@ -1,10 +1,10 @@
 # RideSense
 
-A hosted-training-insights MVP for cyclists. Users link TrainerRoad and Strava, sync workouts into one canonical timeline, and get trend/regression insights plus grounded Q&A over their own training data.
+A hosted-training-insights MVP for cyclists. Users link Strava and upload ride files, sync workouts into one canonical timeline, and get trend/regression insights plus grounded Q&A over their own training data.
 
 ## What this project is
 
-RideSense pulls a rider's workouts from both TrainerRoad and Strava, deduplicates the overlap into a single canonical activity timeline, and runs a deterministic analytics pipeline over it (weekly load, zone distribution, trends, regressions). A thin AI layer answers natural-language questions on top of those facts — it cites the metrics it used and stays out of medical or coaching prescriptions. The dashboard surfaces it as one unified view: activities, plan, comparison blocks, and an Ask interface.
+RideSense pulls a rider's workouts from Strava and uploaded GPX, TCX and FIT files, deduplicates the overlap into a single canonical activity timeline, and runs a deterministic analytics pipeline over it (weekly load, zone distribution, trends, regressions). A thin AI layer answers natural-language questions on top of those facts — it cites the metrics it used and stays out of medical or coaching prescriptions. The dashboard surfaces it as one unified view: activities, plan, comparison blocks, and an Ask interface.
 
 The repository is organized as a working monorepo:
 
