@@ -43,7 +43,7 @@ export function AuthGate({
               {mode === "sign-in" ? "Sign in" : "Create account"}
             </h1>
             <p className="m-0 mt-1.5 text-[13px] text-muted-foreground">
-              Link TrainerRoad and Strava on one merged timeline. Ask grounded questions about progression, regression,
+              Link Strava and upload ride files into one merged timeline. Ask grounded questions about progression, regression,
               load, and intensity.
             </p>
           </div>
