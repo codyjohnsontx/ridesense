@@ -3,7 +3,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "RideSense",
-  description: "Multi-source cycling training insights from TrainerRoad and Strava."
+  description: "Multi-source cycling training insights from Strava and uploaded ride files."
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
