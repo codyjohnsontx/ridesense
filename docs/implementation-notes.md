@@ -8,7 +8,7 @@
 - Backend Supabase JWT verification when `DEV_AUTH_ENABLED=false`.
 - Local SQLite persistence for development.
 - Strava OAuth token storage and synchronous activity sync when credentials are configured.
-- Canonical activity rebuild with duplicate merging to avoid double-counting TrainerRoad + Strava copies.
+- Canonical activity rebuild with duplicate merging to avoid double-counting Strava + uploaded-file copies.
 - Deterministic insights before AI interpretation.
 - OpenAI Responses API adapter with a fallback answer when `OPENAI_API_KEY` is missing.
 
